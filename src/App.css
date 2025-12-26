@@ -1,0 +1,52 @@
+/* #root{
+    margin: 0;
+    padding: 0;
+    text-align: left;
+} */
+
+.btn-sub{
+    margin-left: 25px;
+    padding-bottom: 13px;
+    padding-top: 13px;
+    border: none;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: rgb(88, 178, 243);
+    color: white;
+    border-radius: 5px;
+
+}
+
+.btn-del{
+
+    margin-left: 25px;
+    padding-bottom: 5px;
+    padding-top: 5px;
+    border: none;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: rgb(245, 105, 105);
+    color: white;
+    border-radius: 5px;
+    
+
+}
+
+.btn-edit{
+     margin-left: 25px;
+     margin-top: 15px;
+    padding-bottom: 5px;
+    padding-top: 5px;
+    border: none;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: rgb(74, 200, 131);
+    color: white;
+    border-radius: 5px;
+}
+
+.inp{
+   border-radius: 5px;
+  border-color: black;
+  padding: 7px;
+}
